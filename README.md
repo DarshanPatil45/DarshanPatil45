@@ -10,9 +10,9 @@
 
 ### 🚀 About Me
 
-- ☁️ Cloud Computing enthusiast, currently exploring **Microsoft Azure & AI**
+
 - 📚 Computer Engineering student, sharpening my skills in **C++, Python & SQL**
-- 🛠️ I build full-stack web apps — from AI-powered learning platforms to blockchain-secured finance tools
+- 🛠️ I build full-stack web apps — from AI-powered learning platforms 
 - 🌱 Currently diving deeper into **AI agents, RAG pipelines, and cloud-native architectures**
 - 💬 Ask me about React, TypeScript, Python, or anything full-stack
 - 📫 Reach me at **darshanpatil0454@gmail.com**
